@@ -1,0 +1,59 @@
+{
+  "name": "mcp-forge",
+  "version": "0.1.0",
+  "description": "Zero-bloat CLI that converts any OpenAPI 3.0/3.1 spec into a type-safe, runnable Model Context Protocol (MCP) server with stdio transport and Zod validation.",
+  "type": "module",
+  "bin": {
+    "mcp-forge": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint src tests",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cli",
+    "openapi",
+    "typescript",
+    "zod",
+    "ai-agents"
+  ],
+  "author": "1nsharma",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/1nsharma/mcp-forge.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "yaml": "^2.7.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "@types/node": "^22.13.10",
+    "eslint": "^9.22.0",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.26.1",
+    "vitest": "^3.0.8",
+    "zod": "^3.24.2"
+  }
+}
